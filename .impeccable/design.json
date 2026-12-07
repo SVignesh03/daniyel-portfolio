@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T15:30:00Z",
+  "title": "Design System: E.T. Daniyel — Senior Business Analyst Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Deep Forest Green",
+        "canonical": "#065F46",
+        "tonalRamp": ["#022C22", "#064E3B", "#065F46", "#047857", "#059669", "#34D399", "#A7F3D0", "#ECFDF5"]
+      },
+      "accent-rose": {
+        "role": "secondary",
+        "displayName": "Controlled Rose-Pink",
+        "canonical": "#E11D48",
+        "tonalRamp": ["#4C0519", "#881337", "#9F1239", "#BE123C", "#E11D48", "#FB7185", "#FECDD3", "#FFE4E6"]
+      },
+      "surface-canvas": {
+        "role": "neutral",
+        "displayName": "Mineral Off-White",
+        "canonical": "#F8FAFC",
+        "tonalRamp": ["#0F172A", "#1E293B", "#334155", "#475569", "#64748B", "#CBD5E1", "#E2E8F0", "#F8FAFC"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero positioning headline in deep forest green."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Major section titles across Case Studies, Process, and CTA banner."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Case study engagement titles and methodology stage headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Editorial intro, problem statements, and functional scope descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Engagement index codes, stage indicators, and tabular counts."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-hover",
+        "value": "0 10px 28px -12px rgba(6, 95, 70, 0.16)",
+        "purpose": "Subtle elevation lift when hovering an inspectable case study card."
+      },
+      {
+        "name": "drawer-overlay",
+        "value": "0 25px 50px -12px rgba(15, 23, 42, 0.25)",
+        "purpose": "Depth separation for the slide-over specification drawer."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-drawer",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Exponential ease-out for the case study drawer entrance."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Discovery CTA Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary forest green conversion action for booking a CodeVerse Lab discovery call.",
+      "html": "<a href=\"#\" class=\"ds-btn-primary\">Book a Discovery Call</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: #065F46; color: #FFFFFF; font-family: 'Schibsted Grotesk', sans-serif; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: background-color 150ms ease; } .ds-btn-primary:hover { background: #044E3B; } .ds-btn-primary:focus-visible { outline: 2px solid #065F46; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Specification Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary mineral-surface action for section jumps and external portfolio links.",
+      "html": "<a href=\"#\" class=\"ds-btn-secondary\">Inspect Case Studies</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: #F8FAFC; color: #0F172A; border: 1px solid #E2E8F0; font-family: 'Schibsted Grotesk', sans-serif; font-size: 14px; font-weight: 600; padding: 12px 20px; border-radius: 8px; text-decoration: none; transition: border-color 150ms ease, background-color 150ms ease; } .ds-btn-secondary:hover { background: #FFFFFF; border-color: rgba(6, 95, 70, 0.4); } .ds-btn-secondary:focus-visible { outline: 2px solid #065F46; outline-offset: 2px; }"
+    },
+    {
+      "name": "Active Filter Pill",
+      "kind": "chip",
+      "refersTo": "chip-filter-active",
+      "description": "Controlled rose-pink active state for case study domain filter tabs.",
+      "html": "<button type=\"button\" class=\"ds-filter-active\">All <span>5</span></button>",
+      "css": ".ds-filter-active { display: inline-flex; align-items: center; gap: 8px; background: #E11D48; color: #FFFFFF; border: 1px solid #E11D48; border-radius: 9999px; padding: 8px 14px; font-size: 13px; font-weight: 600; cursor: pointer; } .ds-filter-active span { background: rgba(255, 255, 255, 0.2); border-radius: 9999px; padding: 1px 6px; font-size: 11px; }"
+    },
+    {
+      "name": "Category Classification Tag",
+      "kind": "chip",
+      "refersTo": "chip-category",
+      "description": "Rose-tinted domain badge with WCAG AA dark rose ink.",
+      "html": "<span class=\"ds-chip-category\">E-Commerce &amp; Marketplaces</span>",
+      "css": ".ds-chip-category { display: inline-flex; align-items: center; background: #FFE4E6; color: #9F1239; border: 1px solid #FECDD3; border-radius: 9999px; padding: 2px 10px; font-size: 12px; font-weight: 600; }"
+    },
+    {
+      "name": "Case Study Specification Card",
+      "kind": "card",
+      "refersTo": "card-case-study",
+      "description": "Crisp white engagement card framed by a 1px hairline border.",
+      "html": "<div class=\"ds-card\"><span class=\"ds-chip-category\">SaaS &amp; Operations</span><h3>Bar &amp; Inventory Operations Workflow</h3><p>Designed unit-of-measure conversion models and POS depletion logic.</p></div>",
+      "css": ".ds-card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 12px; padding: 24px; transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-card:hover { border-color: rgba(6, 95, 70, 0.45); box-shadow: 0 10px 28px -12px rgba(6, 95, 70, 0.16); } .ds-card h3 { margin: 12px 0 8px; font-size: 18px; font-weight: 700; color: #0F172A; } .ds-card p { margin: 0; font-size: 14px; line-height: 1.6; color: #475569; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Functional Specification Dossier",
+    "overview": "This system translates the discipline of Business Analysis—BRD/SRS clarity, BPMN workflow logic, and UAT sign-off governance—into a calm, high-trust editorial interface modeled after CodeVerse Lab's clean filterable portfolio structure. Rather than relying on decorative stock illustrations or synthetic metric cards, authority comes from crisp structural framing, disciplined typographic hierarchy, and inspectable specification depth.\n\nEvery surface alternates intentionally between pure crisp white and soft mineral off-white separated by 1px hairline rules. Deep forest green anchors primary headings and discovery-call conversion actions, while controlled rose-pink classifies engagement domains and active filter states with strict restraint.",
+    "keyCharacteristics": [
+      "Structural 1px hairline grids (#E2E8F0) replace heavy drop shadows as the primary spatial organizer.",
+      "Strict dual-accent discipline: deep forest green (#065F46) for authority and conversion; controlled rose-pink (#E11D48 / #FFE4E6) for category taxonomy and active filter states.",
+      "Zero kickers above headings, zero decorative gradients, and zero fabricated metrics under strict client NDA rules."
+    ],
+    "rules": [
+      {
+        "name": "The Two-Role Accent Rule",
+        "body": "Forest green (#065F46) owns authority and conversion; rose-pink (#E11D48 / #FFE4E6) owns domain classification and active filter selection. Neither color is used as ambient page decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Kicker Rule",
+        "body": "Headings stand on their own without uppercase eyebrow labels stacked above them.",
+        "section": "typography"
+      },
+      {
+        "name": "The Honest Mono Rule",
+        "body": "Geist Mono is reserved exclusively for tabular counts, stage indices, and engagement codes—never as a decorative stand-in for prose.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Rested containers never carry drop shadows; depth is earned only by interactive card hover and modal drawer overlays.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use #9F1239 (not raw #E11D48) for text inside #FFE4E6 rose-tint badges so all category chips exceed 4.5:1 WCAG 2.1 AA contrast.",
+      "Do preserve 1px solid #E2E8F0 hairlines as the primary separation mechanism between cards, ledger rows, and methodology stages.",
+      "Do keep all case study descriptions anonymized and grounded in BA deliverables without fabricated metrics."
+    ],
+    "donts": [
+      "Don't add eyebrow/kicker labels above section or hero headings.",
+      "Don't add dark-mode overrides, generic stock illustrations, or decorative gradient blobs.",
+      "Don't use one-sided accent bars (border-l-4) on cards or callouts."
+    ]
+  }
+}
+
